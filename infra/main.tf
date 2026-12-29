@@ -34,3 +34,8 @@ output "aws_account_id" {
   description = "AWS account ID from caller identity data source"
   value       = data.aws_caller_identity.current.account_id
 }
+
+output "test_value" {
+  description = "Value read from vars/test.tfvars"
+  value       = var.test_value
+}

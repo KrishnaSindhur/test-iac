@@ -15,3 +15,9 @@ variable "ami_id" {
   type        = string
   default     = "ami-07860a2d7eb515d9a" # Amazon Linux 2 in us-east-1
 }
+
+variable "test_value" {
+  description = "Marker used to prove which commit the tfvars file came from"
+  type        = string
+  default     = "unset"
+}
