@@ -1,1 +1,1 @@
-test_value = "from-A"
+test_value = "from-B"
